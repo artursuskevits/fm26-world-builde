@@ -34,4 +34,12 @@ Licensing: FMME / Retro-FM-Workbench / football-manager-xml-converter have no li
 | FMF header structure / flag byte meaning | structure VERIFIED; flag meaning HYPOTHESIS | `docs/MODS_ANALYSIS.md` |
 | Batch FMF→XML by command line | UNSUPPORTED (none found); GUI chain PENDING | `docs/BATCH_FMF_TO_XML.md` |
 | Which mods carry competition changes | HYPOTHESIS from public text/names/flag; content not inspected | `docs/MODS_ANALYSIS.md` |
+| Rules (basic Nation Rules `rule_group`, Advanced Rules `files`) present in XML export | VERIFIED | `docs/PHASE3_ADVANCED_RULES_FINDINGS.md` |
+| Rules survive XML import→export and FMF save→load→export | VERIFIED (editor level) | a1==a2, a1~a3, a6~a7, a9~a10 |
+| Programmatic change of one basic rule value, confirmed in editor | VERIFIED | day_of_month 30→29 (exp005) |
+| Programmatic change of one registration rule (`max_squad_size` 68→67), confirmed via editor re-export | VERIFIED | exp007 |
+| Registration rule vocabulary in XML (`squad_selection_rules`: type/compare_type/value) | VERIFIED structure; foreign-limit type names DOCUMENTED (strings), not yet exercised | PHASE3 docs |
+| Modified Advanced Rules pass *Rules > Test Rules* / usable in game | PENDING | editor warns unverified rules are not usable in game |
+| Tower of Icarus structure (Gibraltar, 8 divisions, ctms/Cdvi) | VERIFIED from export | exp008 |
+| Per-club rules | still UNSUPPORTED/no evidence (rules attach to nation/competition groups) | |
 

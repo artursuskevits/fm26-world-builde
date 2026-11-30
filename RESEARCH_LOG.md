@@ -130,3 +130,14 @@ Planned queue in `docs/PHASE3_RULES_RECON.md` §5. Stopped before the first clic
 - **E20 Batch FMF→XML** (`docs/BATCH_FMF_TO_XML.md`): no command-line interface found in editor.exe (only `--disable_threading_optimisations`); official route = Load Editor Data → Export (menu items VERIFIED, chain itself PENDING).
 - **E21 Manual experiments** (`docs/MANUAL_EXPERIMENT_ADVANCED_RULES.md`, `scripts/manual_experiment_prepare.ps1|cleanup.ps1`): A (load competition-only mod, export, diff) ≈12 clicks; B (change one Advanced Rule) ≈15 clicks. Scripts NOT run by me.
 - Tower of Icarus v4.0 copy (provided by the user) is now in `research/mods_copy/`; untouched, not decoded.
+
+---
+# PHASE 3 practical (2026-11-30, GUI driven by Claude with Discord closed)
+Full write-up: `docs/PHASE3_ADVANCED_RULES_FINDINGS.md`. Samples: `samples/phase3/a0..a10`, experiments `experiments/exp005..exp008`.
+- **E22 GUI fix:** clicks were ignored by the freshly restarted editor while Discord (overlay window "Discord Overlay") was running; after Discord was closed and the editor restarted (database dialog: choose "26.2.0 Update"), all clicks worked. Note: databases 2620 vs earlier 2600 samples.
+- **E23 Rules are in the XML export** (basic Nation Rules = `rule_group`; Advanced Rules = `files` list of comp XML) — VERIFIED.
+- **E24 XML import/export and FMF round trips preserve rules** (basic and advanced) — VERIFIED (a1==a2, a1~a3, a6~a7, a9~a10).
+- **E25 Programmatic edits confirmed:** basic rule day_of_month 30→29 (seen in editor UI) and advanced rule max_squad_size 68→67 (seen in re-export) — VERIFIED.
+- **E26 Tower of Icarus (user's copy):** Gibraltar Advanced Rules with 8 divisions, 2 961 db changes; replacement mechanism = `ctms`/`Cdvi`.
+- **E27 Refuted:** header flag byte = "has db changes".
+- Game tests: PENDING.

@@ -9,3 +9,9 @@ backups/
 __pycache__/
 *.pyc
 *.bak
+# third-party mod export (Tower of Icarus) and large re-exports
+research/tower_export/
+research/my_cycle_fmf/
+research/shots/
+# exports derived from other authors' mods (Portugal rules by GDNimrod, etc.) - local only; reproduce with docs/PHASE3_ADVANCED_RULES_FINDINGS.md
+samples/phase3/
