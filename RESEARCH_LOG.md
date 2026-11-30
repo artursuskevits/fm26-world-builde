@@ -141,3 +141,14 @@ Full write-up: `docs/PHASE3_ADVANCED_RULES_FINDINGS.md`. Samples: `samples/phase
 - **E26 Tower of Icarus (user's copy):** Gibraltar Advanced Rules with 8 divisions, 2 961 db changes; replacement mechanism = `ctms`/`Cdvi`.
 - **E27 Refuted:** header flag byte = "has db changes".
 - Game tests: PENDING.
+
+---
+# PHASE 4 (2026-11-30, evening) — engine limits
+Docs: `ENGINE_CAPABILITIES.md`, `docs/ARCH_TOWER_OF_ICARUS.md`, `docs/ARCH_ESTONIA_UEFA_FINLAND.md`. Toolkit frozen as `versions/v2` / tag `toolkit-v2` before the phase. Third-party exports kept local (`research/exports_local`, `research/tower_export`, git-ignored).
+- **E28 Test Rules:** needs saved data; runs per division level (or All). Portugal original: 4/4 verified (~2.5 min); Portugal with `max_squad_size` 68→67: 4/4 verified; saved FMF (`zz_pt_orig`, `zz_pt_mod`) has no unverified-rules warning; status survives FMF reload. Verification stored as `verf` on each level + `generated_start_date_rules` (compare `v1_verified_mod` vs `a9`). Editor-level only; game PENDING.
+- **E29 Estonia D6:** 6-level pyramid, groups at levels 4–5, playoffs, shadow U18 reserve leagues, squad rules (non-EEC, homegrown), cups; mod saved on an older DB (warning dialog).
+- **E30 Tower of Icarus:** analysed (imitation of Swiss: 10-stage divisions, 8 single-leg cup rounds feeding a league table, no draws, vessel nation Gibraltar).
+- **E31 UEFA Super League:** no Advanced Rules; db-change driven continental restructuring (copied comps, `ctms`, club list ops).
+- **E32 Finland:** wizard options; 3 active levels, Second Division `comp_inactive=true`; exp010 programmatic activation → 4th level recognised by Test Rules but **validation FAILED** (promotion/relegation mismatch, "Flexible Format Rules" hint). Not solved.
+- **E33 Toolkit bug:** parser crashed on db_changes records without `new_value` (UEFA mod); fixed in working copy (`absent` value) — frozen v2 unchanged → will be v3.
+- Game tests: PENDING.
