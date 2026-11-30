@@ -1,0 +1,28 @@
+{
+ "objects_added": [],
+ "objects_removed": [],
+ "props_added": [],
+ "props_removed": [],
+ "props_changed": [],
+ "list_ops_added": [
+  {
+   "key": [
+    25,
+    141734423312173749,
+    1668574579
+   ],
+   "what": "table 25 obj 33000117 prop ctms(1668574579)",
+   "op": "{lsop=0, value={new_value={Ttea=3726101319187002373}, odvl={Ttea=8591230755000692442}}}"
+  }
+ ],
+ "list_ops_removed": [],
+ "summary": {
+  "objects_added": 0,
+  "objects_removed": 0,
+  "props_added": 0,
+  "props_removed": 0,
+  "props_changed": 0,
+  "list_ops_added": 1,
+  "list_ops_removed": 0
+ }
+}

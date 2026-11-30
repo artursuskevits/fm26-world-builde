@@ -1,0 +1,37 @@
+{
+  "_comment": "Globe FC - experimental proof-of-concept club. All values editable; nothing is hard-coded in src/.",
+  "format": {"version": 3733, "rule_group_version": 1639, "db_version": "2600"},
+  "ids": {"club_unique_id": 2000778245, "club_random_id": 867550568},
+  "club": {
+    "name": "Globe FC",
+    "short_name": "Globe",
+    "six_letter_name": "GLOBEX",
+    "three_letter_name": "GLB",
+    "nation_db_id": 768,
+    "nation_label": "Finland",
+    "city_db_id": 1300363,
+    "city_label": "Helsinki",
+    "year_founded": 2025,
+    "reputation": 400,
+    "balance": 100000,
+    "transfer_budget": 0,
+    "wage_budget_monthly": 8000,
+    "attendance": 500,
+    "min_attendance": 500,
+    "max_attendance": 500,
+    "training_facilities": 2,
+    "youth_facilities": 3,
+    "youth_coaching": 3,
+    "youth_recruitment": 3,
+    "youth_importance": 10,
+    "corporate_facilities": 0
+  },
+  "pending_research": {
+    "stadium_capacity": 500,
+    "stadium_note": "Stadium is a separate table (Stadium, table 21 per FMME docs) - not yet experimentally verified.",
+    "league_placement": "lowest Finnish division - not yet implemented",
+    "currency_note": "Editor UI shows GBP; raw typed value is stored unchanged. EUR conversion unresolved (HYPOTHESIS)."
+  },
+  "players": 0,
+  "staff": 0
+}

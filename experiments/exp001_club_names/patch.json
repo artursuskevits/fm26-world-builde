@@ -1,0 +1,125 @@
+{
+ "format": "fm26wb-patch-1",
+ "records": [
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131307373,
+   "fourcc": "Cnam",
+   "new": {
+    "tag": "string",
+    "attrs": {
+     "value": "Globe FC"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "string",
+    "attrs": {
+     "value": ""
+    },
+    "children": []
+   },
+   "flags": [
+    "is_client_field",
+    "is_language_field"
+   ]
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131638381,
+   "fourcc": "Csnm",
+   "new": {
+    "tag": "string",
+    "attrs": {
+     "value": "Globe FCGlobe"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "string",
+    "attrs": {
+     "value": "Globe FC"
+    },
+    "children": []
+   },
+   "flags": [
+    "is_client_field",
+    "is_language_field"
+   ]
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131640942,
+   "fourcc": "Csxn",
+   "new": {
+    "tag": "string",
+    "attrs": {
+     "value": "GLOBEX"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "string",
+    "attrs": {
+     "value": ""
+    },
+    "children": []
+   },
+   "flags": [
+    "is_client_field",
+    "is_language_field"
+   ]
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131164526,
+   "fourcc": "Cl3n",
+   "new": {
+    "tag": "string",
+    "attrs": {
+     "value": "GLB"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "string",
+    "attrs": {
+     "value": ""
+    },
+    "children": []
+   },
+   "flags": [
+    "is_client_field",
+    "is_language_field"
+   ]
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131638381,
+   "fourcc": "Csnm",
+   "new": {
+    "tag": "string",
+    "attrs": {
+     "value": "Globe"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "string",
+    "attrs": {
+     "value": "Globe FCGlobe"
+    },
+    "children": []
+   },
+   "flags": [
+    "is_client_field",
+    "is_language_field"
+   ]
+  }
+ ]
+}

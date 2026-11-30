@@ -1,0 +1,20 @@
+{
+ "id": "exp001_club_names",
+ "note": "Name/short/six/three-letter via GUI (E03). Property ids Cnam Csnm Csxn Cl3n.",
+ "status": "VERIFIED-editor-export",
+ "baseline": "s00_blank_club.xml",
+ "modified": "s01_names.xml",
+ "records_baseline": 1,
+ "records_modified": 6,
+ "patch_records": 5,
+ "generated_equals_modified": true,
+ "summary": {
+  "objects_added": 0,
+  "objects_removed": 0,
+  "props_added": 4,
+  "props_removed": 0,
+  "props_changed": 0,
+  "list_ops_added": 0,
+  "list_ops_removed": 0
+ }
+}

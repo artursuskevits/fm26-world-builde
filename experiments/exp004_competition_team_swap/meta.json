@@ -1,0 +1,20 @@
+{
+ "id": "exp004_competition_team_swap",
+ "note": "Teams>Swap in Finnish Second Division Group B (E09): table 25 ctms lsop=0.",
+ "status": "VERIFIED-editor-export",
+ "baseline": "s04_stadium.xml",
+ "modified": "s05_swap.xml",
+ "records_baseline": 30,
+ "records_modified": 31,
+ "patch_records": 1,
+ "generated_equals_modified": true,
+ "summary": {
+  "objects_added": 0,
+  "objects_removed": 0,
+  "props_added": 0,
+  "props_removed": 0,
+  "props_changed": 0,
+  "list_ops_added": 1,
+  "list_ops_removed": 0
+ }
+}

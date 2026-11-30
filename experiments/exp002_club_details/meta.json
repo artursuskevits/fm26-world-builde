@@ -1,0 +1,20 @@
+{
+ "id": "exp002_club_details",
+ "note": "Year founded, reputation, nation, city (E04).",
+ "status": "VERIFIED-editor-export",
+ "baseline": "s01_names.xml",
+ "modified": "s02_details.xml",
+ "records_baseline": 6,
+ "records_modified": 12,
+ "patch_records": 6,
+ "generated_equals_modified": true,
+ "summary": {
+  "objects_added": 0,
+  "objects_removed": 0,
+  "props_added": 4,
+  "props_removed": 0,
+  "props_changed": 0,
+  "list_ops_added": 0,
+  "list_ops_removed": 0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "objects_added": [],
+ "objects_removed": [],
+ "props_added": [
+  {
+   "key": [
+    3,
+    3726101319187002373,
+    1131164526
+   ],
+   "what": "table 3 obj 2000778245 prop Cl3n(1131164526)",
+   "new": "GLB"
+  },
+  {
+   "key": [
+    3,
+    3726101319187002373,
+    1131307373
+   ],
+   "what": "table 3 obj 2000778245 prop Cnam(1131307373)",
+   "new": "Globe FC"
+  },
+  {
+   "key": [
+    3,
+    3726101319187002373,
+    1131638381
+   ],
+   "what": "table 3 obj 2000778245 prop Csnm(1131638381)",
+   "new": "Globe"
+  },
+  {
+   "key": [
+    3,
+    3726101319187002373,
+    1131640942
+   ],
+   "what": "table 3 obj 2000778245 prop Csxn(1131640942)",
+   "new": "GLOBEX"
+  }
+ ],
+ "props_removed": [],
+ "props_changed": [],
+ "list_ops_added": [],
+ "list_ops_removed": [],
+ "summary": {
+  "objects_added": 0,
+  "objects_removed": 0,
+  "props_added": 4,
+  "props_removed": 0,
+  "props_changed": 0,
+  "list_ops_added": 0,
+  "list_ops_removed": 0
+ }
+}

@@ -1,0 +1,25 @@
+<record>
+	<list id="verf"/>
+	<list id="db_changes">
+		<record>
+			<integer id="database_table_type" value="55"/>
+			<large id="db_unique_id" value="4294967297"/>
+			<unsigned id="property" value="1094992978"/>
+			<record id="new_value">
+				<integer id="database_table_type" value="3"/>
+				<integer id="dcty" value="0"/>
+				<large id="db_unique_id" value="3726101319187002373"/>
+			</record>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="726507134"/>
+			<boolean id="is_client_field" value="true"/>
+		</record>
+	</list>
+	<integer id="EDvb" value="1"/>
+	<string id="EDfb" value=""/>
+	<integer id="version" value="3733"/>
+	<integer id="rule_group_version" value="1639"/>
+	<boolean id="beta" value="false"/>
+	<string id="orvs" value="2600"/>
+	<string id="svvs" value="2600"/>
+</record>

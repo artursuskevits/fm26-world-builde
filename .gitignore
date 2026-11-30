@@ -1,0 +1,11 @@
+# Third-party content (other authors' mods / pages) - not ours to redistribute
+research/mods_copy/
+research/workshop_pages/
+research/substack_adv_rules.*
+# raw dump of strings extracted from the commercial editor.exe (curated findings live in docs/)
+research/editor_strings_rules.txt
+# local backups / caches
+backups/
+__pycache__/
+*.pyc
+*.bak
