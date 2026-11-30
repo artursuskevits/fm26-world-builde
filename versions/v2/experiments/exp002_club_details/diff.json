@@ -1,0 +1,55 @@
+{
+ "objects_added": [],
+ "objects_removed": [],
+ "props_added": [
+  {
+   "key": [
+    3,
+    3726101319187002373,
+    1130591353
+   ],
+   "what": "table 3 obj 2000778245 prop Ccty(1130591353)",
+   "new": "{city=5585016559228811, DBID=1300363}"
+  },
+  {
+   "key": [
+    3,
+    3726101319187002373,
+    1131312233
+   ],
+   "what": "table 3 obj 2000778245 prop Cnti(1131312233)",
+   "new": "{Nnat=3298534884096, DBID=768}"
+  },
+  {
+   "key": [
+    3,
+    3726101319187002373,
+    1131570544
+   ],
+   "what": "table 3 obj 2000778245 prop Crep(1131570544)",
+   "new": "1234"
+  },
+  {
+   "key": [
+    3,
+    3726101319187002373,
+    1132029550
+   ],
+   "what": "table 3 obj 2000778245 prop Cyfn(1132029550)",
+   "new": "2025"
+  }
+ ],
+ "props_removed": [],
+ "props_changed": [],
+ "list_ops_added": [],
+ "list_ops_removed": [],
+ "summary": {
+  "objects_added": 0,
+  "objects_removed": 0,
+  "props_added": 4,
+  "props_removed": 0,
+  "props_changed": 0,
+  "list_ops_added": 0,
+  "list_ops_removed": 0
+ }
+}

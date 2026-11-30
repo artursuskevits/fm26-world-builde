@@ -1,0 +1,27 @@
+{
+  "_note": "VERIFIED by differential export from FM26 Pre-Game Editor build 23241532, db 2600 (see RESEARCH_LOG.md, experiments E01-E04). Property ids are 4-char ASCII codes packed big-endian into an unsigned int.",
+  "table_type": 3,
+  "table_name": "Club",
+  "properties": {
+    "name":              {"fourcc": "Cnam", "kind": "string",  "odvl": "",    "language": true,  "client": true},
+    "short_name":        {"fourcc": "Csnm", "kind": "string",  "odvl": "",    "language": true,  "client": true},
+    "six_letter_name":   {"fourcc": "Csxn", "kind": "string",  "odvl": "",    "language": true,  "client": true},
+    "three_letter_name": {"fourcc": "Cl3n", "kind": "string",  "odvl": "",    "language": true,  "client": true},
+    "year_founded":      {"fourcc": "Cyfn", "kind": "integer", "odvl": null,  "client": true, "enable": {"tag": "integer", "value": "1800"}},
+    "reputation":        {"fourcc": "Crep", "kind": "integer", "odvl": "1000"},
+    "nation":            {"fourcc": "Cnti", "kind": "nation",  "client": true, "odvl_nnat": 5},
+    "city":              {"fourcc": "Ccty", "kind": "city",    "client": true},
+    "balance":           {"fourcc": "Ccba", "kind": "integer", "odvl": "0"},
+    "transfer_budget":   {"fourcc": "Ctbu", "kind": "integer", "odvl": "0",  "enable": {"tag": "real", "value": "0.000000"}},
+    "wage_budget_weekly":{"fourcc": "Crmb", "kind": "integer", "odvl": "1",  "enable": {"tag": "real", "value": "0.000000"}},
+    "attendance":        {"fourcc": "Catd", "kind": "integer", "odvl": "10000"},
+    "min_attendance":    {"fourcc": "Cmna", "kind": "integer", "odvl": "10000"},
+    "max_attendance":    {"fourcc": "Cmxa", "kind": "integer", "odvl": "10000"},
+    "training_facilities":{"fourcc": "Ctlv", "kind": "integer", "odvl": "0"},
+    "youth_coaching":    {"fourcc": "Cytv", "kind": "integer", "odvl": "10"},
+    "youth_facilities":  {"fourcc": "Cyfb", "kind": "integer", "odvl": "0"},
+    "youth_recruitment": {"fourcc": "Crcb", "kind": "integer", "odvl": "10"},
+    "youth_importance":  {"fourcc": "Cyim", "kind": "integer", "odvl": "0"},
+    "corporate_facilities":{"fourcc": "CcfE", "kind": "integer", "odvl": "0"}
+  }
+}

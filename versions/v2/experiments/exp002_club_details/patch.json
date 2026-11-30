@@ -1,0 +1,184 @@
+{
+ "format": "fm26wb-patch-1",
+ "records": [
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1132029550,
+   "fourcc": "Cyfn",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "1800"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "null",
+    "attrs": {},
+    "children": []
+   },
+   "flags": [
+    "is_client_field"
+   ]
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1132029550,
+   "fourcc": "Cyfn",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "2100"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "1800"
+    },
+    "children": []
+   },
+   "flags": [
+    "is_client_field"
+   ]
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1132029550,
+   "fourcc": "Cyfn",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "2025"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "2100"
+    },
+    "children": []
+   },
+   "flags": [
+    "is_client_field"
+   ]
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131570544,
+   "fourcc": "Crep",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "1234"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "1000"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131312233,
+   "fourcc": "Cnti",
+   "new": {
+    "tag": "record",
+    "attrs": {},
+    "children": [
+     [
+      "Nnat",
+      {
+       "tag": "large",
+       "attrs": {
+        "value": "3298534884096"
+       },
+       "children": []
+      }
+     ],
+     [
+      "DBID",
+      {
+       "tag": "integer",
+       "attrs": {
+        "value": "768"
+       },
+       "children": []
+      }
+     ]
+    ]
+   },
+   "odvl": {
+    "tag": "record",
+    "attrs": {},
+    "children": [
+     [
+      "Nnat",
+      {
+       "tag": "large",
+       "attrs": {
+        "value": "21474836485"
+       },
+       "children": []
+      }
+     ]
+    ]
+   },
+   "flags": [
+    "is_client_field"
+   ]
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1130591353,
+   "fourcc": "Ccty",
+   "new": {
+    "tag": "record",
+    "attrs": {},
+    "children": [
+     [
+      "city",
+      {
+       "tag": "large",
+       "attrs": {
+        "value": "5585016559228811"
+       },
+       "children": []
+      }
+     ],
+     [
+      "DBID",
+      {
+       "tag": "integer",
+       "attrs": {
+        "value": "1300363"
+       },
+       "children": []
+      }
+     ]
+    ]
+   },
+   "odvl": {
+    "tag": "null",
+    "attrs": {},
+    "children": []
+   },
+   "flags": [
+    "is_client_field"
+   ]
+  }
+ ]
+}

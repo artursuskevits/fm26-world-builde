@@ -1,0 +1,44 @@
+{
+  "_note": "VERIFIED by differential export, FM26 Pre-Game Editor build 23241532, db 2600. See RESEARCH_LOG.md E02-E09. kinds: string | int | money (GBP integer, converted from config currency) | nation | city (existing base entity, ref=id*(2^32+1)) | objref (new object, ref=full 64-bit uid, refkey names the field) | baseref.",
+  "base_ref_multiplier": 4294967297,
+  "tables": {
+    "club": {
+      "table_type": 3,
+      "props": {
+        "name":              {"fourcc": "Cnam", "kind": "string", "odvl": "", "language": true, "client": true, "required": true},
+        "short_name":        {"fourcc": "Csnm", "kind": "string", "odvl": "", "language": true, "client": true},
+        "six_letter_name":   {"fourcc": "Csxn", "kind": "string", "odvl": "", "language": true, "client": true},
+        "three_letter_name": {"fourcc": "Cl3n", "kind": "string", "odvl": "", "language": true, "client": true},
+        "year_founded":      {"fourcc": "Cyfn", "kind": "int", "odvl": null, "client": true, "enable": {"tag": "integer", "value": "1800"}},
+        "reputation":        {"fourcc": "Crep", "kind": "int", "odvl": "1000"},
+        "nation":            {"fourcc": "Cnti", "kind": "nation", "client": true, "refkey": "Nnat", "odvl_nnat": 5, "required": true},
+        "city":              {"fourcc": "Ccty", "kind": "city", "client": true, "refkey": "city"},
+        "stadium":           {"fourcc": "Csti", "kind": "objref", "refkey": "stad", "target_table": "stadium"},
+        "balance":           {"fourcc": "Ccba", "kind": "money", "odvl": "0"},
+        "transfer_budget":   {"fourcc": "Ctbu", "kind": "money", "odvl": "0", "enable": {"tag": "real", "value": "0.000000"}},
+        "wage_budget":       {"fourcc": "Crmb", "kind": "money", "odvl": "1", "enable": {"tag": "real", "value": "0.000000"}, "weekly": true},
+        "attendance":        {"fourcc": "Catd", "kind": "int", "odvl": "10000"},
+        "min_attendance":    {"fourcc": "Cmna", "kind": "int", "odvl": "10000"},
+        "max_attendance":    {"fourcc": "Cmxa", "kind": "int", "odvl": "10000"},
+        "training_facilities": {"fourcc": "Ctlv", "kind": "int", "odvl": "0"},
+        "youth_coaching":    {"fourcc": "Cytv", "kind": "int", "odvl": "10"},
+        "youth_facilities":  {"fourcc": "Cyfb", "kind": "int", "odvl": "0"},
+        "youth_recruitment": {"fourcc": "Crcb", "kind": "int", "odvl": "10"},
+        "youth_importance":  {"fourcc": "Cyim", "kind": "int", "odvl": "0"},
+        "corporate_facilities": {"fourcc": "CcfE", "kind": "int", "odvl": "0"}
+      }
+    },
+    "stadium": {
+      "table_type": 21,
+      "props": {
+        "name":             {"fourcc": "Snam", "kind": "string", "odvl": "", "language": true, "client": true, "required": true},
+        "capacity":         {"fourcc": "Scpy", "kind": "int", "odvl": "0"},
+        "seating_capacity": {"fourcc": "Sscy", "kind": "int", "odvl": "0"},
+        "city":             {"fourcc": "Scti", "kind": "city", "client": true, "refkey": "city"}
+      }
+    }
+  },
+  "competition_ops": {
+    "replace_team": {"table_type": 25, "fourcc": "ctms", "list_op": 0, "elem_key": "Ttea"}
+  }
+}

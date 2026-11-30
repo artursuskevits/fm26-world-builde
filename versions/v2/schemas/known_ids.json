@@ -1,0 +1,12 @@
+{
+  "_note": "Existing base-database ids observed in the editor (db 2600). Used by the validator for referential integrity / collision detection. Extend as new ids are looked up.",
+  "nation": {"768": "Finland", "5": "Algeria"},
+  "city": {"1300363": "Helsinki"},
+  "competition": {"33000117": "Finnish Second Division Group B (level 4)"},
+  "team": {"2000301786": "HJS (Finnish Second Division Group B, short name)"},
+  "occupied": {
+    "club": [],
+    "stadium": []
+  },
+  "currency": {"base": "GBP", "eur_per_gbp": 1.157, "source": "editor Database>Currencies: Euro 1.157, UK Pound Sterling 1.000"}
+}

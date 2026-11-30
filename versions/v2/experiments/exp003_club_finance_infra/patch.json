@@ -1,0 +1,295 @@
+{
+ "format": "fm26wb-patch-1",
+ "records": [
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1130586721,
+   "fourcc": "Ccba",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "100000"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "0"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131700853,
+   "fourcc": "Ctbu",
+   "new": {
+    "tag": "real",
+    "attrs": {
+     "value": "0.000000"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "null",
+    "attrs": {},
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131700853,
+   "fourcc": "Ctbu",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "0"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "0"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131572578,
+   "fourcc": "Crmb",
+   "new": {
+    "tag": "real",
+    "attrs": {
+     "value": "0.000000"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "null",
+    "attrs": {},
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131572578,
+   "fourcc": "Crmb",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "1846"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "1"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1130460260,
+   "fourcc": "Catd",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "501"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "10000"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131245153,
+   "fourcc": "Cmna",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "502"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "10000"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131247713,
+   "fourcc": "Cmxa",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "503"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "10000"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131703414,
+   "fourcc": "Ctlv",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "2"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "0"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1132033142,
+   "fourcc": "Cytv",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "7"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "10"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1132029538,
+   "fourcc": "Cyfb",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "3"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "0"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1131570018,
+   "fourcc": "Crcb",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "8"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "10"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1132030317,
+   "fourcc": "Cyim",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "9"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "0"
+    },
+    "children": []
+   },
+   "flags": []
+  },
+  {
+   "table": 3,
+   "uid": 3726101319187002373,
+   "prop": 1130587717,
+   "fourcc": "CcfE",
+   "new": {
+    "tag": "integer",
+    "attrs": {
+     "value": "4"
+    },
+    "children": []
+   },
+   "odvl": {
+    "tag": "integer",
+    "attrs": {
+     "value": "0"
+    },
+    "children": []
+   },
+   "flags": []
+  }
+ ]
+}

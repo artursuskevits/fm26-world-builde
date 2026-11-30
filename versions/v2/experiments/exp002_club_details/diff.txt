@@ -1,0 +1,4 @@
+   added table 3 obj 2000778245 prop Ccty(1130591353): {city=5585016559228811, DBID=1300363}
+   added table 3 obj 2000778245 prop Cnti(1131312233): {Nnat=3298534884096, DBID=768}
+   added table 3 obj 2000778245 prop Crep(1131570544): 1234
+   added table 3 obj 2000778245 prop Cyfn(1132029550): 2025
