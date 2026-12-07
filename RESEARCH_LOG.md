@@ -166,3 +166,7 @@ Docs: `ENGINE_CAPABILITIES.md`, `docs/ARCH_TOWER_OF_ICARUS.md`, `docs/ARCH_ESTON
 - 2026-12-07: B3.1 and registration D built; fixed missing winter break in B3; editor session NOT run (Discord running). Results: docs/PHASE5_B3_RESULTS.md. 47 tests OK.
 
 - 2026-12-07 (work computer, no GUI): universal ruleset reader and checks, selector-based modules, 20-season static calendar check, 11-entry payment table (none applied), club generator modes. 63 tests OK. 10 builds, no new static problems; Test Rules and game NOT RUN. Home guide H1–H14, PowerShell scripts and portable package added; home scripts 1-3 run on a throwaway unpacked copy with a stand-in editor data folder. Steam returned HTTP 429, so Workshop comments were not read. Frozen as versions/v3.
+
+## 2026-12-07, home session
+
+See docs/HOME_SESSION_2026-12-07.md. Editor only: D6 original and D6+B3.1 pass Test Rules (6/6); mikelinho original FAILS (II liiga B relegation playoff, 2 of 3 teams).

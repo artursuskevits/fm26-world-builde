@@ -55,3 +55,10 @@ Licensing: FMME / Retro-FM-Workbench / football-manager-xml-converter have no li
 | Foreigner / nation home-grown rule types | DOCUMENTED (strings) only | H5 |
 | U21 registration exemption, on-pitch foreigner limit, club colours, status, reserve/youth teams | UNSUPPORTED so far | H6–H9 |
 | Economy payments | table only, nothing written | H12 |
+
+## Home session 2026-12-07 (editor level only)
+
+| Capability | Status | Note |
+|---|---|---|
+| Calendar B3.1 on D6: import + Test Rules | VERIFIED | 6/6; game engine PENDING |
+| mikelinho 1-7 original, Test Rules | FAILED | II liiga B stage, 2 of 3 teams |

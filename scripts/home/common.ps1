@@ -1,7 +1,10 @@
 # Shared helpers. File work only: nothing here starts the editor or the game or touches saves.
 $ErrorActionPreference = "Stop"
 $Project = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
-$EditorData = Join-Path ([Environment]::GetFolderPath("MyDocuments")) "Sports Interactive\Football Manager 26\editor data"
+# The Pre-Game Editor reads and writes its own "Editor 26" folder; the game folder is only a fallback.
+$SiRoot = Join-Path ([Environment]::GetFolderPath("MyDocuments")) "Sports Interactive"
+$EditorData = Join-Path $SiRoot "Editor 26\editor data"
+if (-not (Test-Path $EditorData)) { $EditorData = Join-Path $SiRoot "Football Manager 26\editor data" }
 $Mods = @{
     d6        = @{ id = "3604032698"; sha = "d2de473814592b93c7ff859d48ec0fbbe2d00006fb7613e0fad80ce24688f052" }
     mikelinho = @{ id = "3605337585"; sha = "14150498b2c9fb04f3976c08230aee90f2a80965da16a06b50b028e839b1a629" }
