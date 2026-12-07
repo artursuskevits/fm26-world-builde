@@ -23,3 +23,15 @@ py -3.14 -I src/fm26wb/cli.py catalog-verify
 Seeded experiments: exp001 names, exp002 details, exp003 finance/infrastructure, exp004 competition team swap (all VERIFIED editor exports; regeneration from patch == modified).
 
 Known limits: patches are record-level, so applying one twice duplicates list operations (tested, documented); a patch carries absolute `uid`s — retargeting to another object/competition needs an explicit remap step (not yet written); the diff cannot see competition XML unless the export carries it (PENDING experiment A).
+
+## v3: Advanced Rules и модули Эстонии
+
+| Файл | Назначение |
+|---|---|
+| `src/fm26wb/ruleset.py` | чтение любой выгрузки, выбор турниров селекторами |
+| `src/fm26wb/checks.py` | ссылки, пирамида, число участников, дубли, конфликты модов |
+| `src/fm26wb/inspect_rules.py` | `audit`, `compare`, `conflicts`, `diff` (включая Advanced Rules), `calendar` |
+| `src/fm26wb/estonia/` | модули `registration`, `calendar`, `economy`, `club`; `build.py` |
+| `scripts/home/`, `scripts/make_package.py` | домашние файловые операции и переносимый пакет |
+
+Тестов в проекте: 63.

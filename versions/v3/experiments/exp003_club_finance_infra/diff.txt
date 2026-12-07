@@ -1,0 +1,12 @@
+   added table 3 obj 2000778245 prop Catd(1130460260): 501
+   added table 3 obj 2000778245 prop Ccba(1130586721): 100000
+   added table 3 obj 2000778245 prop CcfE(1130587717): 4
+   added table 3 obj 2000778245 prop Cmna(1131245153): 502
+   added table 3 obj 2000778245 prop Cmxa(1131247713): 503
+   added table 3 obj 2000778245 prop Crcb(1131570018): 8
+   added table 3 obj 2000778245 prop Crmb(1131572578): 1846
+   added table 3 obj 2000778245 prop Ctbu(1131700853): 0
+   added table 3 obj 2000778245 prop Ctlv(1131703414): 2
+   added table 3 obj 2000778245 prop Cyfb(1132029538): 3
+   added table 3 obj 2000778245 prop Cyim(1132030317): 9
+   added table 3 obj 2000778245 prop Cytv(1132033142): 7

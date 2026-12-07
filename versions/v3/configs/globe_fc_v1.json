@@ -1,0 +1,51 @@
+{
+  "_comment": "Globe FC v1 - experimental club. Everything here is data; the generator contains no club-specific values.",
+  "format": {"version": 3733, "rule_group_version": 1639, "db_version": "2600"},
+  "currency": {"input": "EUR", "eur_per_gbp": 1.157, "stored": "GBP"},
+  "objects": [
+    {
+      "key": "globe_arena", "table": "stadium", "unique_id": 2000517723, "random_id": 618373392,
+      "props": {
+        "name": "Globe Arena",
+        "capacity": 500,
+        "seating_capacity": 500,
+        "city": {"db_id": 1300363}
+      }
+    },
+    {
+      "key": "globe_fc", "table": "club", "unique_id": 2000778245, "random_id": 867550568,
+      "props": {
+        "name": "Globe FC",
+        "short_name": "Globe",
+        "six_letter_name": "GLOBEX",
+        "three_letter_name": "GLB",
+        "nation": {"db_id": 768},
+        "city": {"db_id": 1300363},
+        "stadium": "@globe_arena",
+        "year_founded": 2025,
+        "reputation": 400,
+        "balance": {"amount": 100000, "currency": "EUR"},
+        "transfer_budget": {"amount": 0, "currency": "EUR"},
+        "wage_budget": {"amount": 8000, "currency": "EUR", "period": "month"},
+        "attendance": 500,
+        "min_attendance": 500,
+        "max_attendance": 500,
+        "training_facilities": 2,
+        "youth_facilities": 3,
+        "youth_coaching": 3,
+        "youth_recruitment": 3,
+        "youth_importance": 10,
+        "corporate_facilities": 0
+      }
+    }
+  ],
+  "competition_changes": [
+    {
+      "op": "replace_team",
+      "competition_id": 33000117,
+      "old_team_id": 2000301786,
+      "new_team": "@globe_fc",
+      "note": "Finnish Second Division Group B (competition level 4 = lowest Finnish league). Replaced club stays in the world DB, only removed from this league's team list."
+    }
+  ]
+}

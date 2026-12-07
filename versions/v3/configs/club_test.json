@@ -1,0 +1,65 @@
+{
+ "_comment": "TEST ONLY - not the user's club. Used to check the generator in the editor and in a throwaway career.",
+ "baseline": "research/exports_local/e1_estonia.xml",
+ "custom_club": {
+  "format": {
+   "version": 3733,
+   "rule_group_version": 1639,
+   "db_version": "2620"
+  },
+  "currency": {
+   "input": "EUR",
+   "eur_per_gbp": 1.157,
+   "stored": "GBP"
+  },
+  "objects": [
+   {
+    "key": "arena",
+    "table": "stadium",
+    "unique_id": 2000517723,
+    "random_id": 618373392,
+    "props": {
+     "name": "ZZ Test Ground",
+     "capacity": 500,
+     "seating_capacity": 200
+    }
+   },
+   {
+    "key": "club",
+    "table": "club",
+    "unique_id": 2000778245,
+    "random_id": 867550568,
+    "props": {
+     "name": "ZZ Test FC",
+     "short_name": "ZZ Test",
+     "six_letter_name": "ZZTEST",
+     "three_letter_name": "ZZT",
+     "stadium": "@arena",
+     "year_founded": 2027,
+     "reputation": 300,
+     "balance": {
+      "amount": 10000,
+      "currency": "EUR"
+     },
+     "transfer_budget": {
+      "amount": 0,
+      "currency": "EUR"
+     },
+     "wage_budget": {
+      "amount": 1000,
+      "currency": "EUR",
+      "period": "month"
+     },
+     "training_facilities": 3,
+     "youth_facilities": 3,
+     "youth_coaching": 3,
+     "youth_recruitment": 3
+    }
+   }
+  ],
+  "membership": {
+   "mode": "slot",
+   "selector": "lowest"
+  }
+ }
+}

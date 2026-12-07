@@ -1,0 +1,20 @@
+{
+ "id": "exp003_club_finance_infra",
+ "note": "Balance, transfer budget, payroll, attendance, infrastructure (E04).",
+ "status": "VERIFIED-editor-export",
+ "baseline": "s02_details.xml",
+ "modified": "s03_fin_infra.xml",
+ "records_baseline": 12,
+ "records_modified": 26,
+ "patch_records": 14,
+ "generated_equals_modified": true,
+ "summary": {
+  "objects_added": 0,
+  "objects_removed": 0,
+  "props_added": 12,
+  "props_removed": 0,
+  "props_changed": 0,
+  "list_ops_added": 0,
+  "list_ops_removed": 0
+ }
+}

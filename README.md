@@ -18,5 +18,8 @@ Copy the XML into `Documents\Sports Interactive\Editor 26\editor data\` (or brow
 `research/` raw research notes · `samples/` real editor exports + FMF · `schemas/` verified property tables · `configs/` editable JSON · `src/` code · `tests/` · `docs/` · `output/` generated XML.
 See `RESEARCH_LOG.md` (experiments), `CAPABILITIES.md` (status table), `ROADMAP.md`.
 
+## Phase 5 (Estonia)
+At home start with `docs/HOME_TESTING_GUIDE.md`. Package: `py -3 -I scripts/make_package.py`.
+
 ## Status
 Club creation incl. names, nation, city, founding year, reputation, finances and infrastructure is VERIFIED (import + round-trip). Stadium, league placement, rules and in-game tests are not done yet.

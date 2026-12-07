@@ -20,3 +20,7 @@ Run when the screen is free (editor foreground, fg.ps1 == editor): E14 baseline 
 
 ## Phase 3.1 done / next
 Done: toolkit, catalog, tests, manual-experiment recipes, mod triage. Next (needs user clicks or a free screen): Experiment A (competition-only mod → export → diff) and B (one Advanced Rule). Then: write `schemas` entries for any new record types, add a uid-remap step to the patch engine, extend `world.py` to emit competition/rule records.
+
+## Phase 5 (v3)
+Сделано программно: универсальные разбор и проверки, модули Эстонии, статический календарь, домашний гайд, пакет.
+Дальше: H1–H14 из `docs/HOME_TESTING_GUIDE.md` (редактор и игра дома); затем выбор базы, регистрации, выплат, клуба.

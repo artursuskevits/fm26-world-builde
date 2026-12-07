@@ -1,0 +1,347 @@
+<record>
+	<list id="verf"/>
+	<list id="db_changes">
+		<record>
+			<integer id="database_table_type" value="55"/>
+			<large id="db_unique_id" value="4294967297"/>
+			<unsigned id="property" value="1094992978"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<integer id="database_table_type" value="3"/>
+				<integer id="dcty" value="0"/>
+				<large id="db_unique_id" value="3726101319187002373"/>
+			</record>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1684592538"/>
+			<boolean id="is_client_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131307373"/>
+			<string id="new_value" value="Globe FC"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="634532067"/>
+			<string id="odvl" value=""/>
+			<boolean id="is_client_field" value="true"/>
+			<boolean id="is_language_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131638381"/>
+			<string id="new_value" value="Globe"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1558536033"/>
+			<string id="odvl" value=""/>
+			<boolean id="is_client_field" value="true"/>
+			<boolean id="is_language_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131640942"/>
+			<string id="new_value" value="GLOBEX"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="878072295"/>
+			<string id="odvl" value=""/>
+			<boolean id="is_client_field" value="true"/>
+			<boolean id="is_language_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131164526"/>
+			<string id="new_value" value="GLB"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1069013149"/>
+			<string id="odvl" value=""/>
+			<boolean id="is_client_field" value="true"/>
+			<boolean id="is_language_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1132029550"/>
+			<integer id="new_value" value="1800"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="723365867"/>
+			<null id="odvl"/>
+			<boolean id="is_client_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1132029550"/>
+			<integer id="new_value" value="2025"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1966898669"/>
+			<null id="odvl"/>
+			<boolean id="is_client_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131570544"/>
+			<integer id="new_value" value="400"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1377169159"/>
+			<integer id="odvl" value="1000"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131312233"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="Nnat" value="3298534884096"/>
+				<integer id="DBID" value="768"/>
+			</record>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1100574549"/>
+			<record id="odvl">
+				<unsigned id="id" value="1868854892"/>
+				<large id="Nnat" value="21474836485"/>
+			</record>
+			<boolean id="is_client_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="5585016559228811"/>
+				<integer id="DBID" value="1300363"/>
+			</record>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1172023171"/>
+			<null id="odvl"/>
+			<boolean id="is_client_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1130586721"/>
+			<integer id="new_value" value="100000"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="2085723350"/>
+			<integer id="odvl" value="0"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131700853"/>
+			<real id="new_value" value="0.000000"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1989642200"/>
+			<null id="odvl"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131700853"/>
+			<integer id="new_value" value="0"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="251997536"/>
+			<integer id="odvl" value="0"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131572578"/>
+			<real id="new_value" value="0.000000"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="2014658593"/>
+			<null id="odvl"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131572578"/>
+			<integer id="new_value" value="1846"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="932578054"/>
+			<integer id="odvl" value="1"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1130460260"/>
+			<integer id="new_value" value="500"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="969123647"/>
+			<integer id="odvl" value="10000"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131245153"/>
+			<integer id="new_value" value="500"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="596286703"/>
+			<integer id="odvl" value="10000"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131247713"/>
+			<integer id="new_value" value="500"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="55192917"/>
+			<integer id="odvl" value="10000"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131703414"/>
+			<integer id="new_value" value="2"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="214854649"/>
+			<integer id="odvl" value="0"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1132033142"/>
+			<integer id="new_value" value="3"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1873607401"/>
+			<integer id="odvl" value="10"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1132029538"/>
+			<integer id="new_value" value="3"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1911585328"/>
+			<integer id="odvl" value="0"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131570018"/>
+			<integer id="new_value" value="3"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1283131450"/>
+			<integer id="odvl" value="10"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1132030317"/>
+			<integer id="new_value" value="10"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1782022222"/>
+			<integer id="odvl" value="0"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1130587717"/>
+			<integer id="new_value" value="0"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="1009918627"/>
+			<integer id="odvl" value="0"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="55"/>
+			<large id="db_unique_id" value="4294967297"/>
+			<unsigned id="property" value="1094992978"/>
+			<record id="new_value">
+				<integer id="database_table_type" value="21"/>
+				<integer id="dcty" value="0"/>
+				<large id="db_unique_id" value="2655893497357105755"/>
+			</record>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="970011906"/>
+			<boolean id="is_client_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="21"/>
+			<large id="db_unique_id" value="2655893497357105755"/>
+			<unsigned id="property" value="1399742829"/>
+			<string id="new_value" value="Globe Arena"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="189606077"/>
+			<string id="odvl" value=""/>
+			<boolean id="is_client_field" value="true"/>
+			<boolean id="is_language_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="21"/>
+			<large id="db_unique_id" value="2655893497357105755"/>
+			<unsigned id="property" value="1399025785"/>
+			<integer id="new_value" value="500"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="327957472"/>
+			<integer id="odvl" value="0"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="21"/>
+			<large id="db_unique_id" value="2655893497357105755"/>
+			<unsigned id="property" value="1400071033"/>
+			<integer id="new_value" value="500"/>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="152950195"/>
+			<integer id="odvl" value="0"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="21"/>
+			<large id="db_unique_id" value="2655893497357105755"/>
+			<unsigned id="property" value="1399026793"/>
+			<record id="new_value">
+				<large id="city" value="5585016559228811"/>
+				<integer id="DBID" value="1300363"/>
+			</record>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="774493892"/>
+			<null id="odvl"/>
+			<boolean id="is_client_field" value="true"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3726101319187002373"/>
+			<unsigned id="property" value="1131639913"/>
+			<record id="new_value">
+				<large id="stad" value="2655893497357105755"/>
+				<integer id="DBID" value="2000517723"/>
+			</record>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="545909736"/>
+			<null id="odvl"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="25"/>
+			<large id="db_unique_id" value="141734423312173749"/>
+			<unsigned id="property" value="1668574579"/>
+			<record id="new_value">
+				<integer id="lsop" value="0"/>
+				<record id="value">
+					<record id="new_value">
+						<large id="Ttea" value="3726101319187002373"/>
+					</record>
+					<record id="odvl">
+						<large id="Ttea" value="8591230755000692442"/>
+					</record>
+				</record>
+			</record>
+			<integer id="version" value="3733"/>
+			<integer id="db_random_id" value="203538906"/>
+		</record>
+	</list>
+	<integer id="EDvb" value="1"/>
+	<string id="EDfb" value=""/>
+	<integer id="version" value="3733"/>
+	<integer id="rule_group_version" value="1639"/>
+	<boolean id="beta" value="false"/>
+	<string id="orvs" value="2600"/>
+	<string id="svvs" value="2600"/>
+	<list id="files"/>
+	<string id="description" value=""/>
+	<string id="author" value=""/>
+	<integer id="XSvC" value="1"/>
+	<string id="EdBr" value="fm26-rel-prod"/>
+	<date id="EdDt" day="30" month="11" year="2026" time="1300"/>
+</record>

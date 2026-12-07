@@ -1,0 +1,4 @@
+   added table 3 obj 2000778245 prop Cl3n(1131164526): GLB
+   added table 3 obj 2000778245 prop Cnam(1131307373): Globe FC
+   added table 3 obj 2000778245 prop Csnm(1131638381): Globe
+   added table 3 obj 2000778245 prop Csxn(1131640942): GLOBEX

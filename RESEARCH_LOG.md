@@ -152,3 +152,17 @@ Docs: `ENGINE_CAPABILITIES.md`, `docs/ARCH_TOWER_OF_ICARUS.md`, `docs/ARCH_ESTON
 - **E32 Finland:** wizard options; 3 active levels, Second Division `comp_inactive=true`; exp010 programmatic activation → 4th level recognised by Test Rules but **validation FAILED** (promotion/relegation mismatch, "Flexible Format Rules" hint). Not solved.
 - **E33 Toolkit bug:** parser crashed on db_changes records without `new_value` (UEFA mod); fixed in working copy (`absent` value) — frozen v2 unchanged → will be v3.
 - Game tests: PENDING.
+
+## Phase 5 — Estonia Rebuild (2026-12-07)
+
+- No full Timo Estonia base found (only his D2 item, not installed). Installed "Estonia D6" is by another author; used as stand-in. Original copied to backups/ with matching SHA-256.
+- Estonia module pipeline added (src/fm26wb/estonia, configs/estonia.json). 45 tests OK. B0, B1 A/B/C, B3 built; structural checks only.
+- Found and fixed in the calendar transform: weekday snapping reordered playoff legs; pre-season dates collapsed onto the season start.
+- PENDING: editor import, FMF round trip, Test Rules, game simulation. B2/B4/B5 wait for user decisions.
+- Details: docs/PHASE5_ESTONIA_PLAN.md and docs/ESTONIA_*.md.
+
+- 2026-12-07: D6 accepted as Estonia base. Full export review (docs/PHASE5_REVIEW.md); D6 contains the team-add op (ctms lsop=0); 2 overlapping CSrs fields with UEFA Super League; calendar now also moves date_range, youth leagues, basic rules (46 tests OK). Editor session prepared, not run (docs/ESTONIA_GUI_SESSION.md).
+
+- 2026-12-07: B3.1 and registration D built; fixed missing winter break in B3; editor session NOT run (Discord running). Results: docs/PHASE5_B3_RESULTS.md. 47 tests OK.
+
+- 2026-12-07 (work computer, no GUI): universal ruleset reader and checks, selector-based modules, 20-season static calendar check, 11-entry payment table (none applied), club generator modes. 63 tests OK. 10 builds, no new static problems; Test Rules and game NOT RUN. Home guide H1–H14, PowerShell scripts and portable package added; home scripts 1-3 run on a throwaway unpacked copy with a stand-in editor data folder. Steam returned HTTP 429, so Workshop comments were not read. Frozen as versions/v3.

@@ -1,0 +1,480 @@
+{
+ "_comment": "Variants and payments are proposals; nothing is approved. Selectors keep the config independent of a mod's ids.",
+ "baseline": "research/exports_local/e1_estonia.xml",
+ "registration_variants": {
+  "A": {
+   "_label": "Close to 2027 EJL (approximation)",
+   "rules": {
+    "level:0": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "match_squad": 10,
+      "xi": 6
+     },
+     "club_trained": {
+      "xi": 2
+     }
+    },
+    "level:1": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "match_squad": 5,
+      "xi": 3
+     }
+    },
+    "level:2": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "match_squad": 3
+     }
+    },
+    "level:3": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "squad": 3
+     }
+    },
+    "level:4": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "squad": 3
+     }
+    },
+    "level:5": {
+     "max_squad_size": 35
+    },
+    "level:6": {
+     "max_squad_size": 35
+    },
+    "cups": {
+     "max_squad_size": 30
+    }
+   }
+  },
+  "B": {
+   "_label": "Moderate liberalisation",
+   "rules": {
+    "level:0": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "xi": 8
+     },
+     "nation_trained": {
+      "u21_match_squad": 4
+     }
+    },
+    "level:1": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "xi": 6
+     },
+     "nation_trained": {
+      "u21_match_squad": 4
+     }
+    },
+    "level:2": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "xi": 5
+     }
+    },
+    "level:3": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "xi": 4
+     }
+    },
+    "level:4": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "xi": 4
+     }
+    },
+    "level:5": {
+     "max_squad_size": 35
+    },
+    "level:6": {
+     "max_squad_size": 35
+    },
+    "cups": {
+     "max_squad_size": 30
+    }
+   }
+  },
+  "C": {
+   "_label": "Free market",
+   "rules": {
+    "level:0": {
+     "max_squad_size": 35,
+     "nation_trained": {
+      "u21_match_squad": 3
+     }
+    },
+    "level:1": {
+     "max_squad_size": 35,
+     "nation_trained": {
+      "u21_match_squad": 3
+     }
+    },
+    "level:2": {
+     "max_squad_size": 35
+    },
+    "level:3": {
+     "max_squad_size": 35
+    },
+    "level:4": {
+     "max_squad_size": 35
+    },
+    "level:5": {
+     "max_squad_size": 35
+    },
+    "level:6": {
+     "max_squad_size": 35
+    },
+    "cups": {
+     "max_squad_size": 35
+    }
+   }
+  },
+  "D": {
+   "_label": "Research variant D; youth exemption and on-pitch limit are not supported",
+   "rules": {
+    "level:0": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "xi": 8
+     },
+     "nation_trained": {
+      "squad": 10
+     },
+     "youth_exempt_under": 21,
+     "on_pitch_foreigners": 8
+    },
+    "level:1": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "xi": 8
+     },
+     "nation_trained": {
+      "squad": 10
+     },
+     "youth_exempt_under": 21,
+     "on_pitch_foreigners": 8
+    },
+    "level:2": {
+     "max_squad_size": 30,
+     "foreigners": {
+      "xi": 8
+     },
+     "nation_trained": {
+      "squad": 10
+     },
+     "youth_exempt_under": 21,
+     "on_pitch_foreigners": 8
+    },
+    "level:3": {
+     "max_squad_size": 30
+    },
+    "level:4": {
+     "max_squad_size": 30
+    },
+    "level:5": {
+     "max_squad_size": 30
+    },
+    "level:6": {
+     "max_squad_size": 30
+    },
+    "cups": {
+     "max_squad_size": 30
+    }
+   }
+  }
+ },
+ "calendar_B31": {
+  "_comment": "PRIMARY experimental calendar (user's choice for testing).",
+  "original_season": [
+   "1 mar",
+   "28 nov"
+  ],
+  "new_segments": [
+   [
+    "25 jul",
+    "8 dec"
+   ],
+   [
+    "18 feb",
+    "30 may"
+   ]
+  ],
+  "winter_break": [
+   "13 dec",
+   "15 feb"
+  ],
+  "season_update_day": "20 jun",
+  "season_window": [
+   "1 jul",
+   "10 jun"
+  ],
+  "transfer_windows": [
+   [
+    "1 jan",
+    "28 feb"
+   ],
+   [
+    "15 jun",
+    "31 aug"
+   ]
+  ]
+ },
+ "calendar": {
+  "_comment": "B3 (long winter break). Primary experiment is calendar_B31.",
+  "original_season": [
+   "1 mar",
+   "28 nov"
+  ],
+  "new_segments": [
+   [
+    "25 jul",
+    "24 nov"
+   ],
+   [
+    "3 mar",
+    "30 may"
+   ]
+  ],
+  "winter_break": [
+   "29 nov",
+   "28 feb"
+  ],
+  "season_update_day": "20 jun",
+  "season_window": [
+   "1 jul",
+   "10 jun"
+  ],
+  "transfer_windows": [
+   [
+    "1 jan",
+    "28 feb"
+   ],
+   [
+    "15 jun",
+    "31 aug"
+   ]
+  ]
+ },
+ "economy": {
+  "eur_per_gbp": 1.157,
+  "payments": [
+   {
+    "key": "uefa_qualifying_per_round",
+    "amount": 175000,
+    "currency": "EUR",
+    "year": "2026/27",
+    "source": "UEFA circular 48/2026 https://editorial.uefa.com/resources/02a7-211827b73041-d7386ee4869f-1000/20260713_circular_2026_48_en.pdf",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": "uefa",
+    "builtin_risk": "paid by the game's own UEFA competitions: never add",
+    "apply": false
+   },
+   {
+    "key": "uecl_exit_q1_bonus",
+    "amount": 150000,
+    "currency": "EUR",
+    "year": "2026/27",
+    "source": "UEFA circular 48/2026 https://editorial.uefa.com/resources/02a7-211827b73041-d7386ee4869f-1000/20260713_circular_2026_48_en.pdf",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": "uefa",
+    "builtin_risk": "paid by the game's own UEFA competitions: never add",
+    "apply": false
+   },
+   {
+    "key": "uecl_exit_q2_bonus",
+    "amount": 350000,
+    "currency": "EUR",
+    "year": "2026/27",
+    "source": "UEFA circular 48/2026 https://editorial.uefa.com/resources/02a7-211827b73041-d7386ee4869f-1000/20260713_circular_2026_48_en.pdf",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": "uefa",
+    "builtin_risk": "paid by the game's own UEFA competitions: never add",
+    "apply": false
+   },
+   {
+    "key": "uecl_league_phase_fee",
+    "amount": 3170000,
+    "currency": "EUR",
+    "year": "2026/27",
+    "source": "UEFA circular 48/2026 https://editorial.uefa.com/resources/02a7-211827b73041-d7386ee4869f-1000/20260713_circular_2026_48_en.pdf",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": "uefa",
+    "builtin_risk": "paid by the game's own UEFA competitions: never add",
+    "apply": false
+   },
+   {
+    "key": "ucl_champion_without_league_phase",
+    "amount": 260000,
+    "currency": "EUR",
+    "year": "2026/27",
+    "source": "UEFA circular 48/2026 https://editorial.uefa.com/resources/02a7-211827b73041-d7386ee4869f-1000/20260713_circular_2026_48_en.pdf",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": "uefa",
+    "builtin_risk": "paid by the game's own UEFA competitions: never add",
+    "apply": false
+   },
+   {
+    "key": "uefa_solidarity_per_premium_club",
+    "amount": 220000,
+    "currency": "EUR",
+    "year": "2025",
+    "source": "https://soccernet.ee/artikkel/premium-liiga-kolmik-jattis-esiliiga-klubid-siiski-rahast-ilma-levada-miks-peaksime-oma-raha-kellegagi-jagama (2.2m shared by 10 clubs)",
+    "confidence": "press",
+    "xml_field": "initial_tv_money",
+    "selector": "top",
+    "builtin_risk": "game may already pay solidarity; check club finances first (home test H12)",
+    "apply": false
+   },
+   {
+    "key": "current_premium_tv_money_in_D6",
+    "amount": 20000,
+    "currency": "GBP",
+    "year": "mod",
+    "source": "value found in Estonia D6 (no TV rights are sold in reality)",
+    "confidence": "none",
+    "xml_field": "initial_tv_money",
+    "selector": "top",
+    "builtin_risk": "this is what the base already pays",
+    "apply": false
+   },
+   {
+    "key": "entry_fee_premium",
+    "amount": 9970,
+    "currency": "EUR",
+    "year": "2027",
+    "source": "EJL 2027 regulations https://jalgpall.ee/ejl/dokumendid; 10 x minimum wage 997 https://employers.ee/2027-aasta-alampalk-on-997-eurot/",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": null,
+    "builtin_risk": "expense; no rules field",
+    "apply": false
+   },
+   {
+    "key": "entry_fee_esiliiga",
+    "amount": 4985,
+    "currency": "EUR",
+    "year": "2027",
+    "source": "EJL 2027 regulations https://jalgpall.ee/ejl/dokumendid; 5 x minimum wage",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": null,
+    "builtin_risk": "expense; no rules field",
+    "apply": false
+   },
+   {
+    "key": "entry_fee_ii_liiga",
+    "amount": 1800,
+    "currency": "EUR",
+    "year": "2027",
+    "source": "EJL 2027 regulations https://jalgpall.ee/ejl/dokumendid",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": null,
+    "builtin_risk": "expense; no rules field",
+    "apply": false
+   },
+   {
+    "key": "entry_fee_iii_iv_liiga",
+    "amount": 1200,
+    "currency": "EUR",
+    "year": "2027",
+    "source": "EJL 2027 regulations https://jalgpall.ee/ejl/dokumendid",
+    "confidence": "official",
+    "xml_field": null,
+    "selector": null,
+    "builtin_risk": "expense; no rules field",
+    "apply": false
+   }
+  ]
+ },
+ "custom_club": {
+  "format": {
+   "version": 3733,
+   "rule_group_version": 1639,
+   "db_version": "2620"
+  },
+  "currency": {
+   "input": "EUR",
+   "eur_per_gbp": 1.157,
+   "stored": "GBP"
+  },
+  "objects": [
+   {
+    "key": "arena",
+    "table": "stadium",
+    "unique_id": 2000517723,
+    "random_id": 618373392,
+    "props": {
+     "name": null,
+     "capacity": null,
+     "seating_capacity": null,
+     "city": {
+      "db_id": null
+     }
+    }
+   },
+   {
+    "key": "club",
+    "table": "club",
+    "unique_id": 2000778245,
+    "random_id": 867550568,
+    "props": {
+     "name": null,
+     "short_name": null,
+     "six_letter_name": null,
+     "three_letter_name": null,
+     "city": {
+      "db_id": null
+     },
+     "stadium": "@arena",
+     "year_founded": null,
+     "reputation": null,
+     "balance": {
+      "amount": null,
+      "currency": "EUR"
+     },
+     "transfer_budget": {
+      "amount": null,
+      "currency": "EUR"
+     },
+     "wage_budget": {
+      "amount": null,
+      "currency": "EUR",
+      "period": "month"
+     },
+     "training_facilities": null,
+     "youth_facilities": null,
+     "youth_coaching": null,
+     "youth_recruitment": null,
+     "attendance": null,
+     "min_attendance": null,
+     "max_attendance": null,
+     "youth_importance": null,
+     "corporate_facilities": null
+    }
+   }
+  ],
+  "colours": null,
+  "status": null,
+  "reserve_teams": null,
+  "youth_teams": null,
+  "known_ids": {},
+  "membership": {
+   "mode": null,
+   "selector": null,
+   "old_team_id": null
+  }
+ }
+}

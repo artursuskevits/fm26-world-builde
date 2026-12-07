@@ -16,3 +16,7 @@ research/shots/
 # exports derived from other authors' mods (Portugal rules by GDNimrod, etc.) - local only; reproduce with docs/PHASE3_ADVANCED_RULES_FINDINGS.md
 samples/phase3/
 research/exports_local/
+
+research/phase5_web/
+
+dist/
